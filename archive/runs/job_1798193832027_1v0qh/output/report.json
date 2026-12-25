@@ -1,0 +1,50 @@
+{
+  "input_path": "archive/runs/job_1798193832027_1v0qh/input/000_sau-rieng-sau-ri-com-vang-hat-lep-1.png",
+  "input_mode": "single_image",
+  "status": "ok",
+  "grade": "HANG_DAC_BIET",
+  "size_tier": "L",
+  "reasons": [
+    "Phân hạng sơ bộ trên 1 góc ảnh tĩnh -> HANG_DAC_BIET (cỡ L, thấy 3 hộc trên góc này, lỗi bề mặt 0.00%; cần video 360° để chốt tổng số hộc)."
+  ],
+  "warnings": [
+    "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 215.3,
+    "locule_ms": 181.2,
+    "defect_ms": 49.4,
+    "total_ms": 467.8
+  },
+  "size": {
+    "valid_views": 1,
+    "total_views": 1,
+    "height_px": 469.35,
+    "d_max_px": 440.19,
+    "d_min_px": 440.19,
+    "calibrated": false,
+    "mm_per_px": null,
+    "height_mm": null,
+    "d_max_mm": null,
+    "d_min_mm": null,
+    "volume_cm3": null,
+    "size_tier": "L",
+    "mean_confidence": 0.663
+  },
+  "locules": {
+    "mode": "single_image_visible",
+    "locule_count": null,
+    "visible_max_in_single_view": 3,
+    "rotation_sign_used": 0,
+    "clusters": [],
+    "mean_confidence": 0.726
+  },
+  "defects": {
+    "total_defect_pct": 0.0,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": []
+  }
+}

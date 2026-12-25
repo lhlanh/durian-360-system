@@ -1,0 +1,36 @@
+{
+  "input_path": "archive/runs/job_1798193718784_bgzn6/input/000_pngtree-durian-mon-thong-is-king-of-fruits-durian-png-image_1794849.jpg",
+  "input_mode": "single_image",
+  "status": "no_fruit_detected",
+  "grade": "CAN_KIEM_TRA_LAI",
+  "size_tier": "N/A",
+  "reasons": [
+    "Model kích thước (YOLOv8s) không phát hiện thấy trái sầu riêng trong khung hình."
+  ],
+  "warnings": [
+    "Model kích thước (YOLOv8s) không phát hiện thấy trái 'durian' trên khung nào."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 85.5,
+    "locule_ms": 177.1,
+    "defect_ms": 31.9,
+    "total_ms": 298.8
+  },
+  "size": null,
+  "locules": {
+    "mode": "single_image_visible",
+    "locule_count": null,
+    "visible_max_in_single_view": 0,
+    "rotation_sign_used": 0,
+    "clusters": [],
+    "mean_confidence": 0.0
+  },
+  "defects": {
+    "total_defect_pct": 0.0,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": []
+  }
+}

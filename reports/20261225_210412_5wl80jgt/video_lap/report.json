@@ -1,0 +1,93 @@
+{
+  "input_path": "reports/20261225_210412_5wl80jgt/video_lap/still.mp4",
+  "input_mode": "video_360",
+  "status": "low_confidence",
+  "grade": "CAN_KIEM_TRA_LAI",
+  "size_tier": "M",
+  "reasons": [
+    "Quá ít góc khác nhau. Kiểm tra ảnh trùng hoặc video đứng yên.",
+    "Các mốc quan sát trùng hoặc có khoảng trống góc quá lớn."
+  ],
+  "warnings": [
+    "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 642.7,
+    "locule_ms": 392.7,
+    "defect_ms": 210.8,
+    "inference_ms": 1246.3,
+    "decision_ms": 1304.3,
+    "total_ms": 1458.7,
+    "sampling_ms": 28.6,
+    "render_video_ms": 133.7
+  },
+  "size": {
+    "valid_views": 18,
+    "total_views": 18,
+    "height_px": 375.4,
+    "d_max_px": 324.26,
+    "d_min_px": 324.26,
+    "calibrated": false,
+    "mm_per_px": null,
+    "height_mm": null,
+    "d_max_mm": null,
+    "d_min_mm": null,
+    "volume_cm3": null,
+    "size_tier": "M",
+    "mean_confidence": 0.956
+  },
+  "locules": {
+    "mode": "partial_views",
+    "locule_count": null,
+    "visible_max_in_single_view": 1,
+    "rotation_sign_used": -1,
+    "clusters": [],
+    "mean_confidence": 0.753
+  },
+  "defects": {
+    "total_defect_pct": null,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": [],
+    "evidence": [],
+    "unmeasured_labels": []
+  },
+  "coverage": {
+    "eligible": false,
+    "confirmed": true,
+    "valid_views": 18,
+    "total_views": 18,
+    "distinct_views": 1,
+    "noisy_frames": [],
+    "duplicate_frames": [],
+    "max_gap_deg": 360.0,
+    "reasons": [
+      "Quá ít góc khác nhau. Kiểm tra ảnh trùng hoặc video đứng yên.",
+      "Các mốc quan sát trùng hoặc có khoảng trống góc quá lớn."
+    ]
+  },
+  "sample_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "video_codec": "h264",
+  "frame_count": 18
+}

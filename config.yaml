@@ -1,0 +1,127 @@
+# Cấu hình hệ thống tích hợp 3 mô hình AI phân loại sầu riêng 360°
+# (Toàn bộ ngưỡng phân loại & tham số thuật toán được quản lý tại đây)
+
+device: "auto"           # "auto" (ưu tiên cuda -> mps -> cpu), hoặc chỉ định "mps", "cpu", "cuda:0"
+batch_size: 8            # Số khung hình chạy batch cùng lúc trên GPU/CPU
+
+sampling:
+  num_views: 18          # Số góc lấy mẫu đều trong 1 vòng 360° (18 góc = mỗi 20°/khung)
+  anti_blur_window: 1    # Kiểm tra ±1 khung lân cận để chọn khung sắc nét nhất (chống nhòe chuyển động)
+
+models:
+  size:
+    weights: "weights/size_yolov8s.pt"
+    sha256: "45dbb4443db3f2670f3884f8b5ce5dc756ae53797c3cb20171fc2d903ef1d1a4"
+    imgsz: 640
+    conf: 0.35
+    expected_labels: ["durian"]
+  locule:
+    weights: "weights/locule_yolo11n.pt"
+    sha256: "bdee49d7fffb47a0f7ad9f2a3522e7c811f3d0aa872da8bb307ac2c0ea28a77a"
+    imgsz: 640
+    conf: 0.25
+    expected_labels: ["hoc-sr"]
+  defect:
+    weights: "weights/defect_yolo26n.pt"
+    sha256: "7a1501ee70999c847b385e30146d5432b1b8483a155c07061a901cda41c5103e"
+    imgsz: 640
+    conf: 0.25
+    expected_labels: ["gay gai", "nam moc", "rep sap", "thoi hong"]
+
+size:
+  mm_per_px: null                # Hệ số hiệu chuẩn camera (mm/pixel). Để null nếu chưa hiệu chuẩn (xuất pixel)
+  roi_pad_ratio: 0.06            # Nới rộng 6% hộp trái để không cắt mất gai/lỗi ở mép vỏ
+  min_box_area_ratio: 0.01       # Bỏ qua hộp trái nhỏ hơn 1% diện tích ảnh
+  fallback_full_frame_roi: false # True nếu ảnh/video chụp cận cảnh vỏ trái chiếm toàn khung hình
+  volume_tiers_cm3:              # Phân nhóm kích cỡ theo thể tích ellipsoid (khi đã có mm_per_px)
+    XL: 4500.0
+    L: 3200.0
+    M: 2000.0
+  pixel_area_ratio_tiers:        # Phân nhóm kích cỡ tương đối theo tỷ lệ diện tích hộp trái / khung hình (khi chưa hiệu chuẩn)
+    XL: 0.55
+    L: 0.40
+    M: 0.25
+
+locule:
+  # Các ngưỡng gom cụm hộc dưới đây dùng cho ảnh rời. Chiều quay áp dụng cả video.
+  center_band: 0.55              # Chỉ chiếu các hộc nằm trong dải ±55% bán kính quanh trục tâm trái
+  rotation_sign: "auto"          # "auto" (ưu tiên chuyển động hộc, dự phòng bằng phaseCorrelate), hoặc 1 / -1
+  merge_deg: 28.0                # Khoảng cách góc tối đa (độ) để gộp các phát hiện cùng 1 hộc
+  max_cluster_span_deg: 45.0     # Chống nối chuỗi (chaining): 1 cụm hộc không vượt quá 45°
+  min_observations: 1            # Số lần quan sát tối thiểu để công nhận 1 cụm hộc
+
+defect:
+  severe_classes: ["thoi hong", "nam moc"]
+  repeat_by_label: {"rep sap": 0.50, "gay gai": 0.40, "nam moc": 0.50, "thoi hong": 0.50}
+  area:  # ngưỡng hình ảnh thử nghiệm, chưa được hiệu chuẩn với mask thực
+    position_tolerance_deg: 11
+    max_saturation: 65
+    min_brightness: 170
+    min_component_px: 12
+  min_consistent_fraction: 0.75 # tỷ lệ quan sát cùng vị trí vỏ tối thiểu
+  min_conf_repeated_severe: 0.50  # mỗi góc xác nhận thối/mốc phải đạt mức này
+  min_conf_repeated: 0.40  # gãy gai, rệp sáp trên video
+  min_views_for_severe: 2            # Trên video 360°, lỗi nặng xuất hiện ở >= 2 góc nhìn -> xác nhận loại
+  min_conf_single_view_severe: 0.75  # Hoặc xuất hiện ở 1 góc nhưng độ tự tin >= 0.75
+  min_angle_sep_deg: 8.0            # Khoảng cách góc danh định tối thiểu giữa hai lần xác nhận
+  instance_merge_deg: 25.0           # Ngưỡng góc (độ) để gộp cùng 1 vết lỗi vật lý qua các frame
+  instance_merge_v: 0.18             # Ngưỡng chênh lệch cao độ chuẩn hóa (0..1) khi gộp vết lỗi
+
+fusion:
+  # Quy tắc thử nghiệm nội bộ. Không dùng làm chứng nhận chất lượng.
+  min_valid_views: 3
+  min_valid_fraction: 0.75
+  min_distinct_fraction: 0.75
+  min_patch_difference: 5.0  # Chênh lệch xám trung bình trên vùng giữa trái
+  min_neighbor_correlation: 0.10  # Kiểm tra nhiễu trắng trên vùng giữa trái có độ lệch chuẩn xám từ 15
+  max_gap_deg: 125
+  full_turn_confirmed: true # Mặc định mỗi hồ sơ video hoặc bộ ảnh là một vòng
+  # Khi thiếu diện tích lỗi nhẹ, chỉ xét các hạng cho phép dùng phần đã đo.
+  grades:
+    - name: "HANG_DAC_BIET"
+      allow_partial_area: false
+      min_locules: 4
+      max_defect_pct: 1.0
+      disallowed_defects: ["thoi hong", "nam moc", "rep sap"]
+    - name: "HANG_I"
+      allow_partial_area: true
+      min_locules: 3
+      max_defect_pct: 3.0
+      disallowed_defects: ["thoi hong", "nam moc"]
+    - name: "HANG_II"
+      allow_partial_area: true
+      min_locules: 2
+      max_defect_pct: 5.0
+      disallowed_defects: ["thoi hong"]
+  fallback_grade: "LOAI"
+  # Chỉ áp dụng cho phần trái nhìn thấy trong 1 ảnh. Không suy ra tổng hộc.
+  single_image_grades:
+    - {name: HANG_I, min_visible_locules: 2, max_defect_pct: 3.0}
+    - {name: HANG_II, min_visible_locules: 1, max_defect_pct: 5.0}
+
+# Chế độ video cơ khí. Tham số thiết kế, chưa hiệu chuẩn trên dây chuyền.
+tracking:
+  turn_seconds: 3.6
+  speed_deg_s: 100.0
+  tolerance_frames: 0.55  # cho phép làm tròn số khung tại 24/29,97 FPS
+  band_radius: 0.06       # hai vạch tại tâm ± 6% bán kính hộp trái
+  min_locule_hits: 3
+  min_defect_hits: 2
+  max_gap_deg: 24.0       # giới hạn nội suy qua đoạn mất hộp
+  match_deg: 17.0         # sai lệch góc khi nối hai quan sát liên tiếp
+  reid_deg: 11.0          # ghép lại các đoạn tách rời, kể cả qua biên 360°
+  max_height_diff: 0.13   # cao độ vết lỗi / chiều cao trái
+  max_crossing_deg: 40.0   # thời gian đi qua dải đếm khi còn quan sát liên tục
+  max_residual_radius: 0.24  # sai số chuyển động giữa hai khung / bán kính trái
+  min_crossing_conf: 0.40   # cần hộp đủ tin cậy ở hai phía của dải đếm
+  axis_sigma_deg: 6.0       # bề rộng làm trơn tâm của hộp trái theo thời gian
+  axis_x_px: null           # ghi đè khi đã đo trục máy theo pixel tại đúng độ phân giải
+  gate_gap_deg: 16.0        # hạn chế nối qua hai vạch khi mất dấu ngay tại tâm
+  duplicate_event_deg: 15.0
+  overlap_iou: 0.42
+  weak_overlap_conf: 0.35
+
+video_inference:
+  crop_locule: false
+  crop_defect: false
+  thresholds: {"hoc-sr": 0.25, "gay gai": 0.25, "rep sap": 0.25, "nam moc": 0.25, "thoi hong": 0.25}

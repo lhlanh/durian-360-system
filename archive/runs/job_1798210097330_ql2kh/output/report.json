@@ -1,0 +1,163 @@
+{
+  "input_path": "archive/runs/job_1798210097330_ql2kh/input/000_durian_rotate.mov",
+  "input_mode": "video_360",
+  "status": "low_confidence",
+  "grade": "CAN_KIEM_TRA_LAI",
+  "size_tier": "M",
+  "reasons": [
+    "Chưa xác nhận đầu vào ghi đúng một vòng quay đều của cùng một trái."
+  ],
+  "warnings": [
+    "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối.",
+    "Có hộp lỗi ngoài dải đo. Không thể suy ra diện tích đầy đủ."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 1268.7,
+    "locule_ms": 911.9,
+    "defect_ms": 586.1,
+    "inference_ms": 2766.8,
+    "decision_ms": 3894.2,
+    "total_ms": 4905.6,
+    "sampling_ms": 917.5,
+    "render_video_ms": 995.8
+  },
+  "size": {
+    "valid_views": 18,
+    "total_views": 18,
+    "height_px": 878.35,
+    "d_max_px": 945.32,
+    "d_min_px": 863.12,
+    "calibrated": false,
+    "mm_per_px": null,
+    "height_mm": null,
+    "d_max_mm": null,
+    "d_min_mm": null,
+    "volume_cm3": null,
+    "size_tier": "M",
+    "mean_confidence": 0.912
+  },
+  "locules": {
+    "mode": "partial_views",
+    "locule_count": null,
+    "visible_max_in_single_view": 3,
+    "rotation_sign_used": -1,
+    "clusters": [],
+    "mean_confidence": 0.688
+  },
+  "defects": {
+    "total_defect_pct": null,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [
+      {
+        "label": "gay gai",
+        "unique_instances": 2,
+        "views_seen": 3,
+        "area_pct": null,
+        "max_confidence": 0.346
+      }
+    ],
+    "instances": [
+      {
+        "instance_id": 1,
+        "label": "gay gai",
+        "angle_deg": 247.1,
+        "v_norm": 0.42,
+        "views_seen": 2,
+        "max_confidence": 0.34643417596817017,
+        "measured": false
+      },
+      {
+        "instance_id": 2,
+        "label": "gay gai",
+        "angle_deg": 303.8,
+        "v_norm": 0.564,
+        "views_seen": 1,
+        "max_confidence": 0.26936662197113037,
+        "measured": false
+      }
+    ],
+    "evidence": [
+      {
+        "frame": 36,
+        "label": "gay gai",
+        "confidence": 0.3464,
+        "angle_deg": 202.5,
+        "box": [
+          1091.8,
+          276.22,
+          1338.04,
+          620.75
+        ]
+      },
+      {
+        "frame": 38,
+        "label": "gay gai",
+        "confidence": 0.2642,
+        "angle_deg": 213.75,
+        "box": [
+          1023.8,
+          254.34,
+          1344.6,
+          665.56
+        ]
+      },
+      {
+        "frame": 62,
+        "label": "gay gai",
+        "confidence": 0.2694,
+        "angle_deg": 348.75,
+        "box": [
+          514.85,
+          443.31,
+          628.01,
+          676.04
+        ]
+      }
+    ],
+    "unmeasured_labels": [
+      "gay gai"
+    ]
+  },
+  "coverage": {
+    "eligible": false,
+    "confirmed": false,
+    "valid_views": 18,
+    "total_views": 18,
+    "distinct_views": 16,
+    "noisy_frames": [],
+    "duplicate_frames": [],
+    "max_gap_deg": 39.38,
+    "reasons": [
+      "Chưa xác nhận đầu vào ghi đúng một vòng quay đều của cùng một trái."
+    ]
+  },
+  "sample_indices": [
+    1,
+    5,
+    6,
+    12,
+    13,
+    18,
+    20,
+    24,
+    27,
+    31,
+    36,
+    38,
+    43,
+    45,
+    49,
+    52,
+    56,
+    61
+  ],
+  "video_codec": "h264",
+  "frame_count": 64,
+  "preliminary_grade": null,
+  "preliminary_reasons": [],
+  "input_files": [
+    "000_durian_rotate.mov"
+  ]
+}

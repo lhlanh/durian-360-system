@@ -1,0 +1,42 @@
+test_01_weights_and_model_metadata (test_pipeline.TestDurian360Pipeline) ... ok
+test_02_locule_360_wraparound_clustering (test_pipeline.TestDurian360Pipeline)
+5 hộc vật lý (kể cả hộc nằm tại biên 2° / 358°) qua 18 góc quay phải gom đúng về 5 cụm. ... ok
+test_03_defect_central_strip_no_double_counting (test_pipeline.TestDurian360Pipeline)
+1 vết 'nam moc' xuất hiện ở 3 frame liên tiếp phải gộp thành 1 thực thể; box chồng nhau không cộng đúp. ... ok
+test_04_roi_gating_blocks_background_noise (test_pipeline.TestDurian360Pipeline)
+Ảnh CAD băng tải (không có sầu riêng) phải bị chặn false positive nhờ Anchor ROI từ Model 1. ... ok
+test_05_end_to_end_video_cli_and_vis (test_pipeline.TestDurian360Pipeline)
+Tạo video 36 khung hình tạm, chạy CLI pipeline.py và kiểm tra JSON + ảnh Debug Strip. ... ok
+test_06_annotated_video_rendering_3_colors (test_pipeline.TestDurian360Pipeline)
+Xuất video H.264 vẽ đồng thời 3 màu bounding box của cả 3 model và xác minh đọc lại đủ 24 khung. ... ok
+test_07_web_server_upload_analyze_and_range_stream (test_pipeline.TestDurian360Pipeline)
+Kiểm thử máy chủ Web UI: /api/health, /api/upload, /api/analyze và HTTP 206 Range cho video. ... ok
+test_between_two_keyframes_and_stride (test_regressions.RegressionTests) ... ok
+test_cleanup_preserves_unmarked_and_active_runs (test_regressions.RegressionTests) ... ok
+test_close_frames_are_not_two_independent_views (test_regressions.RegressionTests) ... ok
+test_coverage_and_realistic_projected_boxes (test_regressions.RegressionTests) ... ok
+test_disjoint_vs_duplicate_boxes_on_one_photo (test_regressions.RegressionTests) ... ok
+test_duplicate_in_otherwise_distinct_set (test_regressions.RegressionTests) ... ok
+test_frozen_video_with_real_models (test_regressions.RegressionTests) ... ok
+test_high_confidence_rot_retained_at_edge (test_regressions.RegressionTests) ... ok
+test_invalid_options_rejected (test_regressions.RegressionTests) ... ok
+test_missing_branch_cannot_mean_no_detection (test_regressions.RegressionTests) ... ok
+test_missing_coverage_preserves_severe_warning (test_regressions.RegressionTests) ... ok
+test_missing_report_and_low_coverage (test_regressions.RegressionTests) ... ok
+test_no_fruit_is_not_zero_defect (test_regressions.RegressionTests) ... ok
+test_numeric_order (test_regressions.RegressionTests) ... ok
+test_one_of_two_defects_outside_strip (test_regressions.RegressionTests) ... ok
+test_output_paths_are_separate (test_regressions.RegressionTests) ... ok
+test_real_photo_and_single_file_folder (test_regressions.RegressionTests) ... ok
+test_repeated_photos_do_not_create_new_locules (test_regressions.RegressionTests) ... ok
+test_server_validation_and_unconfirmed_input (test_regressions.RegressionTests) ... ok
+test_three_colors_outside_header (test_regressions.RegressionTests) ... ok
+test_three_frames_unique_indices (test_regressions.RegressionTests) ... ok
+test_tier_boundaries (test_regressions.RegressionTests) ... ok
+test_weight_config_does_not_overwrite_files (test_regressions.RegressionTests) ... ok
+test_white_noise_cannot_be_graded_even_if_confirmed (test_regressions.RegressionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 13.152s
+
+OK

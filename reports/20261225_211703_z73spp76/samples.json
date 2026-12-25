@@ -1,0 +1,444 @@
+[
+  {
+    "input_path": "tests/fixtures/images/000_hinh-dang.jpg",
+    "input_mode": "single_image",
+    "status": "low_confidence",
+    "grade": "CAN_KIEM_TRA_LAI",
+    "size_tier": "M",
+    "reasons": [
+      "Chưa đủ góc để xếp hạng toàn trái.",
+      "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+    ],
+    "warnings": [
+      "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+    ],
+    "device": "mps",
+    "latency_ms": {
+      "size_ms": 163.5,
+      "locule_ms": 124.4,
+      "defect_ms": 61.6,
+      "inference_ms": 349.5,
+      "decision_ms": 352.5,
+      "total_ms": 361.3,
+      "sampling_ms": 2.2
+    },
+    "size": {
+      "valid_views": 1,
+      "total_views": 1,
+      "height_px": 374.45,
+      "d_max_px": 324.86,
+      "d_min_px": 324.86,
+      "calibrated": false,
+      "mm_per_px": null,
+      "height_mm": null,
+      "d_max_mm": null,
+      "d_min_mm": null,
+      "volume_cm3": null,
+      "size_tier": "M",
+      "mean_confidence": 0.96
+    },
+    "locules": {
+      "mode": "single_image_visible",
+      "locule_count": null,
+      "visible_max_in_single_view": 1,
+      "rotation_sign_used": 0,
+      "clusters": [],
+      "mean_confidence": 0.758
+    },
+    "defects": {
+      "total_defect_pct": 0.0,
+      "has_severe_defect": false,
+      "severe_labels_triggered": [],
+      "by_class": [],
+      "instances": [],
+      "evidence": [],
+      "unmeasured_labels": []
+    },
+    "coverage": {
+      "eligible": false,
+      "confirmed": false,
+      "valid_views": 1,
+      "total_views": 1,
+      "distinct_views": 1,
+      "noisy_frames": [],
+      "duplicate_frames": [],
+      "max_gap_deg": 360.0,
+      "reasons": [
+        "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+      ]
+    },
+    "sample_indices": [
+      0
+    ],
+    "video_codec": null,
+    "frame_count": 1,
+    "preliminary_grade": "HANG_II",
+    "preliminary_reasons": [
+      "Thấy 1 hộc trên vùng trái, vùng hộp lỗi chiếm 0.00%.",
+      "Ngưỡng thử nghiệm của hạng này là ít nhất 1 hộc nhìn thấy và tối đa 5% vùng hộp lỗi."
+    ]
+  },
+  {
+    "input_path": "tests/fixtures/images/000_images.jpeg",
+    "input_mode": "single_image",
+    "status": "low_confidence",
+    "grade": "CAN_KIEM_TRA_LAI",
+    "size_tier": "XL",
+    "reasons": [
+      "Chưa đủ góc để xếp hạng toàn trái.",
+      "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+    ],
+    "warnings": [
+      "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+    ],
+    "device": "mps",
+    "latency_ms": {
+      "size_ms": 176.5,
+      "locule_ms": 172.0,
+      "defect_ms": 79.1,
+      "inference_ms": 427.6,
+      "decision_ms": 430.9,
+      "total_ms": 445.2,
+      "sampling_ms": 1.7
+    },
+    "size": {
+      "valid_views": 1,
+      "total_views": 1,
+      "height_px": 560.46,
+      "d_max_px": 331.72,
+      "d_min_px": 331.72,
+      "calibrated": false,
+      "mm_per_px": null,
+      "height_mm": null,
+      "d_max_mm": null,
+      "d_min_mm": null,
+      "volume_cm3": null,
+      "size_tier": "XL",
+      "mean_confidence": 0.971
+    },
+    "locules": {
+      "mode": "single_image_visible",
+      "locule_count": null,
+      "visible_max_in_single_view": 1,
+      "rotation_sign_used": 0,
+      "clusters": [],
+      "mean_confidence": 0.733
+    },
+    "defects": {
+      "total_defect_pct": 0.0,
+      "has_severe_defect": false,
+      "severe_labels_triggered": [],
+      "by_class": [],
+      "instances": [],
+      "evidence": [],
+      "unmeasured_labels": []
+    },
+    "coverage": {
+      "eligible": false,
+      "confirmed": false,
+      "valid_views": 1,
+      "total_views": 1,
+      "distinct_views": 1,
+      "noisy_frames": [],
+      "duplicate_frames": [],
+      "max_gap_deg": 360.0,
+      "reasons": [
+        "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+      ]
+    },
+    "sample_indices": [
+      0
+    ],
+    "video_codec": null,
+    "frame_count": 1,
+    "preliminary_grade": "HANG_II",
+    "preliminary_reasons": [
+      "Thấy 1 hộc trên vùng trái, vùng hộp lỗi chiếm 0.00%.",
+      "Ngưỡng thử nghiệm của hạng này là ít nhất 1 hộc nhìn thấy và tối đa 5% vùng hộp lỗi."
+    ]
+  },
+  {
+    "input_path": "tests/fixtures/images/000_pngtree-durian-mon-thong-is-king-of-fruits-durian-png-image_1794849.jpg",
+    "input_mode": "single_image",
+    "status": "no_fruit_detected",
+    "grade": "CAN_KIEM_TRA_LAI",
+    "size_tier": "N/A",
+    "reasons": [
+      "Chưa xác định được trái. Cần kiểm tra lại ảnh."
+    ],
+    "warnings": [
+      "Model kích thước (YOLOv8s) không phát hiện thấy trái 'durian' trên khung nào."
+    ],
+    "device": "mps",
+    "latency_ms": {
+      "size_ms": 51.4,
+      "locule_ms": 43.8,
+      "defect_ms": 20.2,
+      "inference_ms": 115.5,
+      "decision_ms": 116.6,
+      "total_ms": 124.2,
+      "sampling_ms": 1.0
+    },
+    "size": null,
+    "locules": {
+      "mode": "single_image_visible",
+      "locule_count": null,
+      "visible_max_in_single_view": 0,
+      "rotation_sign_used": 0,
+      "clusters": [],
+      "mean_confidence": 0.0
+    },
+    "defects": {
+      "total_defect_pct": null,
+      "has_severe_defect": false,
+      "severe_labels_triggered": [],
+      "by_class": [],
+      "instances": [],
+      "evidence": [],
+      "unmeasured_labels": []
+    },
+    "coverage": {
+      "eligible": false,
+      "confirmed": false,
+      "valid_views": 0,
+      "total_views": 1,
+      "distinct_views": 0,
+      "noisy_frames": [],
+      "duplicate_frames": [],
+      "max_gap_deg": 360,
+      "reasons": [
+        "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+      ]
+    },
+    "sample_indices": [
+      0
+    ],
+    "video_codec": null,
+    "frame_count": 1,
+    "preliminary_grade": null,
+    "preliminary_reasons": [
+      "Chưa xác định được trái. Hãy chụp rõ một trái trong khung hình."
+    ]
+  },
+  {
+    "input_path": "tests/fixtures/images/000_sau-rieng-sau-ri-com-vang-hat-lep-1.png",
+    "input_mode": "single_image",
+    "status": "low_confidence",
+    "grade": "CAN_KIEM_TRA_LAI",
+    "size_tier": "L",
+    "reasons": [
+      "Chưa đủ góc để xếp hạng toàn trái.",
+      "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+    ],
+    "warnings": [
+      "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+    ],
+    "device": "mps",
+    "latency_ms": {
+      "size_ms": 299.8,
+      "locule_ms": 181.3,
+      "defect_ms": 72.9,
+      "inference_ms": 554.0,
+      "decision_ms": 565.0,
+      "total_ms": 573.0,
+      "sampling_ms": 10.0
+    },
+    "size": {
+      "valid_views": 1,
+      "total_views": 1,
+      "height_px": 469.35,
+      "d_max_px": 440.19,
+      "d_min_px": 440.19,
+      "calibrated": false,
+      "mm_per_px": null,
+      "height_mm": null,
+      "d_max_mm": null,
+      "d_min_mm": null,
+      "volume_cm3": null,
+      "size_tier": "L",
+      "mean_confidence": 0.663
+    },
+    "locules": {
+      "mode": "single_image_visible",
+      "locule_count": null,
+      "visible_max_in_single_view": 3,
+      "rotation_sign_used": 0,
+      "clusters": [],
+      "mean_confidence": 0.726
+    },
+    "defects": {
+      "total_defect_pct": 0.0,
+      "has_severe_defect": false,
+      "severe_labels_triggered": [],
+      "by_class": [],
+      "instances": [],
+      "evidence": [],
+      "unmeasured_labels": []
+    },
+    "coverage": {
+      "eligible": false,
+      "confirmed": false,
+      "valid_views": 1,
+      "total_views": 1,
+      "distinct_views": 1,
+      "noisy_frames": [],
+      "duplicate_frames": [],
+      "max_gap_deg": 360.0,
+      "reasons": [
+        "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+      ]
+    },
+    "sample_indices": [
+      0
+    ],
+    "video_codec": null,
+    "frame_count": 1,
+    "preliminary_grade": "HANG_I",
+    "preliminary_reasons": [
+      "Thấy 3 hộc trên vùng trái, vùng hộp lỗi chiếm 0.00%.",
+      "Ngưỡng thử nghiệm của hạng này là ít nhất 2 hộc nhìn thấy và tối đa 3% vùng hộp lỗi."
+    ]
+  },
+  {
+    "input_path": "tests/fixtures/images/000_test2.jpg",
+    "input_mode": "single_image",
+    "status": "low_confidence",
+    "grade": "CAN_KIEM_TRA_LAI",
+    "size_tier": "L",
+    "reasons": [
+      "Chưa đủ góc để xếp hạng toàn trái.",
+      "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+    ],
+    "warnings": [
+      "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+    ],
+    "device": "mps",
+    "latency_ms": {
+      "size_ms": 67.4,
+      "locule_ms": 45.7,
+      "defect_ms": 22.2,
+      "inference_ms": 135.3,
+      "decision_ms": 200.1,
+      "total_ms": 287.3,
+      "sampling_ms": 53.5
+    },
+    "size": {
+      "valid_views": 1,
+      "total_views": 1,
+      "height_px": 2136.95,
+      "d_max_px": 1509.53,
+      "d_min_px": 1509.53,
+      "calibrated": false,
+      "mm_per_px": null,
+      "height_mm": null,
+      "d_max_mm": null,
+      "d_min_mm": null,
+      "volume_cm3": null,
+      "size_tier": "L",
+      "mean_confidence": 0.448
+    },
+    "locules": {
+      "mode": "single_image_visible",
+      "locule_count": null,
+      "visible_max_in_single_view": 1,
+      "rotation_sign_used": 0,
+      "clusters": [],
+      "mean_confidence": 0.752
+    },
+    "defects": {
+      "total_defect_pct": 0.0,
+      "has_severe_defect": false,
+      "severe_labels_triggered": [],
+      "by_class": [],
+      "instances": [],
+      "evidence": [],
+      "unmeasured_labels": []
+    },
+    "coverage": {
+      "eligible": false,
+      "confirmed": false,
+      "valid_views": 1,
+      "total_views": 1,
+      "distinct_views": 1,
+      "noisy_frames": [],
+      "duplicate_frames": [],
+      "max_gap_deg": 360.0,
+      "reasons": [
+        "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+      ]
+    },
+    "sample_indices": [
+      0
+    ],
+    "video_codec": null,
+    "frame_count": 1,
+    "preliminary_grade": "HANG_II",
+    "preliminary_reasons": [
+      "Thấy 1 hộc trên vùng trái, vùng hộp lỗi chiếm 0.00%.",
+      "Ngưỡng thử nghiệm của hạng này là ít nhất 1 hộc nhìn thấy và tối đa 5% vùng hộp lỗi."
+    ]
+  },
+  {
+    "input_path": "tests/fixtures/cad.jpg",
+    "input_mode": "single_image",
+    "status": "no_fruit_detected",
+    "grade": "CAN_KIEM_TRA_LAI",
+    "size_tier": "N/A",
+    "reasons": [
+      "Chưa xác định được trái. Cần kiểm tra lại ảnh."
+    ],
+    "warnings": [
+      "Model kích thước (YOLOv8s) không phát hiện thấy trái 'durian' trên khung nào."
+    ],
+    "device": "mps",
+    "latency_ms": {
+      "size_ms": 180.0,
+      "locule_ms": 155.2,
+      "defect_ms": 63.9,
+      "inference_ms": 399.0,
+      "decision_ms": 403.7,
+      "total_ms": 408.4,
+      "sampling_ms": 4.6
+    },
+    "size": null,
+    "locules": {
+      "mode": "single_image_visible",
+      "locule_count": null,
+      "visible_max_in_single_view": 0,
+      "rotation_sign_used": 0,
+      "clusters": [],
+      "mean_confidence": 0.0
+    },
+    "defects": {
+      "total_defect_pct": null,
+      "has_severe_defect": false,
+      "severe_labels_triggered": [],
+      "by_class": [],
+      "instances": [],
+      "evidence": [],
+      "unmeasured_labels": []
+    },
+    "coverage": {
+      "eligible": false,
+      "confirmed": false,
+      "valid_views": 0,
+      "total_views": 1,
+      "distinct_views": 0,
+      "noisy_frames": [],
+      "duplicate_frames": [],
+      "max_gap_deg": 360,
+      "reasons": [
+        "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+      ]
+    },
+    "sample_indices": [
+      0
+    ],
+    "video_codec": null,
+    "frame_count": 1,
+    "preliminary_grade": null,
+    "preliminary_reasons": [
+      "Chưa xác định được trái. Hãy chụp rõ một trái trong khung hình."
+    ]
+  }
+]

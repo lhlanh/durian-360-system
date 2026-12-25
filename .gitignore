@@ -1,0 +1,19 @@
+# Các phiên mới chỉ lưu trên máy chạy ứng dụng.
+/runs/
+/reports/20*/
+!reports/20261225_210412_5wl80jgt/
+!reports/20261225_211703_z73spp76/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+~$*
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/

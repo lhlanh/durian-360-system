@@ -1,0 +1,50 @@
+{
+  "input_path": "archive/runs/job_1798193650352_osf6i/input/000_test2.jpg",
+  "input_mode": "single_image",
+  "status": "ok",
+  "grade": "HANG_DAC_BIET",
+  "size_tier": "L",
+  "reasons": [
+    "Phân hạng sơ bộ trên 1 góc ảnh tĩnh -> HANG_DAC_BIET (cỡ L, thấy 1 hộc trên góc này, lỗi bề mặt 0.00%; cần video 360° để chốt tổng số hộc)."
+  ],
+  "warnings": [
+    "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 141.7,
+    "locule_ms": 66.4,
+    "defect_ms": 26.5,
+    "total_ms": 390.3
+  },
+  "size": {
+    "valid_views": 1,
+    "total_views": 1,
+    "height_px": 2136.95,
+    "d_max_px": 1509.53,
+    "d_min_px": 1509.53,
+    "calibrated": false,
+    "mm_per_px": null,
+    "height_mm": null,
+    "d_max_mm": null,
+    "d_min_mm": null,
+    "volume_cm3": null,
+    "size_tier": "L",
+    "mean_confidence": 0.448
+  },
+  "locules": {
+    "mode": "single_image_visible",
+    "locule_count": null,
+    "visible_max_in_single_view": 1,
+    "rotation_sign_used": 0,
+    "clusters": [],
+    "mean_confidence": 0.752
+  },
+  "defects": {
+    "total_defect_pct": 0.0,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": []
+  }
+}

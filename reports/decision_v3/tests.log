@@ -1,0 +1,94 @@
+test_axis_resists_outlier_and_preserves_box (test_fusion_v2.GeometryTests) ... ok
+test_color_evidence_and_tiny_noise (test_fusion_v2.GeometryTests) ... ok
+test_consensus_across_zero_and_color_intersection (test_fusion_v2.GeometryTests) ... ok
+test_crop_offsets_and_class_filter (test_fusion_v2.GeometryTests) ... ok
+test_keep_strong_pair_and_non_overlapping_boxes (test_fusion_v2.GeometryTests) ... ok
+test_weak_duplicate_same_path (test_fusion_v2.GeometryTests) ... ok
+test_all_tentative_tracks_are_advisory (test_fusion_v2.GradeTests) ... ok
+test_area_boundaries (test_fusion_v2.GradeTests) ... ok
+test_confirmed_mold_priority_for_rejection (test_fusion_v2.GradeTests) ... ok
+test_divert_instead_of_grading_invalid_video (test_fusion_v2.GradeTests) ... ok
+test_partial_area_does_not_create_zero_or_promote_to_special (test_fusion_v2.GradeTests) ... ok
+test_partial_area_obeys_measured_portion (test_fusion_v2.GradeTests) ... ok
+test_partial_area_respects_number_of_locules (test_fusion_v2.GradeTests) ... ok
+test_pending_mold_only_triggers_review (test_fusion_v2.GradeTests) ... ok
+test_severe_overrides_missing_area_and_pending_alert (test_fusion_v2.GradeTests) ... ok
+test_unmeasured_insect_is_final_grade_I (test_fusion_v2.GradeTests) ... ok
+test_01_weights_and_model_metadata (test_pipeline.TestDurian360Pipeline) ... ok
+test_02_locule_360_wraparound_clustering (test_pipeline.TestDurian360Pipeline)
+5 hộc vật lý (kể cả hộc nằm tại biên 2° / 358°) qua 18 góc quay phải gom đúng về 5 cụm. ... ok
+test_03_defect_central_strip_no_double_counting (test_pipeline.TestDurian360Pipeline)
+1 vết 'nam moc' xuất hiện ở 3 frame liên tiếp phải gộp thành 1 thực thể; box chồng nhau không cộng đúp. ... ok
+test_04_roi_gating_blocks_background_noise (test_pipeline.TestDurian360Pipeline)
+Ảnh CAD băng tải (không có sầu riêng) phải bị chặn false positive nhờ Anchor ROI từ Model 1. ... ok
+test_05_end_to_end_video_cli_and_vis (test_pipeline.TestDurian360Pipeline)
+Tạo video 36 khung hình tạm, chạy CLI pipeline.py và kiểm tra JSON + ảnh Debug Strip. ... ok
+test_06_annotated_video_rendering_3_colors (test_pipeline.TestDurian360Pipeline)
+Xuất video H.264 vẽ đồng thời 3 màu bounding box của cả 3 model và xác minh đọc lại đủ 24 khung. ... ok
+test_07_web_server_upload_analyze_and_range_stream (test_pipeline.TestDurian360Pipeline)
+Kiểm thử máy chủ Web UI: /api/health, /api/upload, /api/analyze và HTTP 206 Range cho video. ... [WebUI] 127.0.0.1 - "GET /api/health HTTP/1.1" 200 -
+[WebUI] 127.0.0.1 - "POST /api/upload?job_id=test_job_001&filename=clip_12.mp4 HTTP/1.1" 200 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_between_two_keyframes_and_stride (test_regressions.RegressionTests) ... ok
+test_cleanup_preserves_unmarked_and_active_runs (test_regressions.RegressionTests) ... ok
+test_close_frames_are_not_two_independent_views (test_regressions.RegressionTests) ... ok
+test_coverage_and_realistic_projected_boxes (test_regressions.RegressionTests) ... ok
+test_disjoint_vs_duplicate_boxes_on_one_photo (test_regressions.RegressionTests) ... ok
+test_duplicate_in_otherwise_distinct_set (test_regressions.RegressionTests) ... ok
+test_frozen_video_with_real_models (test_regressions.RegressionTests) ... ok
+test_high_confidence_rot_retained_at_edge (test_regressions.RegressionTests) ... ok
+test_invalid_options_rejected (test_regressions.RegressionTests) ... ok
+test_missing_branch_cannot_mean_no_detection (test_regressions.RegressionTests) ... ok
+test_missing_coverage_preserves_severe_warning (test_regressions.RegressionTests) ... ok
+test_missing_report_and_low_coverage (test_regressions.RegressionTests) ... ok
+test_no_fruit_is_not_zero_defect (test_regressions.RegressionTests) ... ok
+test_numeric_order (test_regressions.RegressionTests) ... ok
+test_one_of_two_defects_outside_strip (test_regressions.RegressionTests) ... ok
+test_output_paths_are_separate (test_regressions.RegressionTests) ... ok
+test_photo_handles_suspected_and_severe_rot (test_regressions.RegressionTests) ... ok
+test_photo_rejects_noise_and_incomplete_measurements (test_regressions.RegressionTests) ... ok
+test_photo_uses_fruit_region_for_other_models (test_regressions.RegressionTests) ... ok
+test_photo_uses_visible_count_and_local_area (test_regressions.RegressionTests) ... ok
+test_real_photo_and_single_file_folder (test_regressions.RegressionTests) ... ok
+test_repeated_photos_do_not_create_new_locules (test_regressions.RegressionTests) ... ok
+test_server_validation_and_unconfirmed_input (test_regressions.RegressionTests) ... [WebUI] 127.0.0.1 - "POST /api/upload?job_id=demo&filename=fruit.jpg HTTP/1.1" 200 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 400 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 400 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 400 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 400 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 400 -
+[WebUI] 127.0.0.1 - "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_three_colors_outside_header (test_regressions.RegressionTests) ... ok
+test_three_frames_unique_indices (test_regressions.RegressionTests) ... ok
+test_tier_boundaries (test_regressions.RegressionTests) ... ok
+test_weight_config_does_not_overwrite_files (test_regressions.RegressionTests) ... ok
+test_white_noise_cannot_be_graded_even_if_confirmed (test_regressions.RegressionTests) ... ok
+test_adjacent_strong_views_not_independent (test_stabilization.StabilizationTests) ... ok
+test_alternating_ids_for_one_pass (test_stabilization.StabilizationTests) ... ok
+test_big_jump_does_not_create_crossing (test_stabilization.StabilizationTests) ... ok
+test_continuous_slow_crossing (test_stabilization.StabilizationTests) ... ok
+test_flow_disagrees_with_apparent_crossing (test_stabilization.StabilizationTests) ... ok
+test_optical_flow_and_raw_box_preservation (test_stabilization.StabilizationTests) ... ok
+test_station_ui_and_defaults (test_stabilization.StabilizationTests) ... ok
+test_stationary_defect_is_not_independent_evidence (test_stabilization.StabilizationTests) ... ok
+test_weak_gate_exit (test_stabilization.StabilizationTests) ... ok
+test_weak_repeated_mold_never_confirms (test_stabilization.StabilizationTests) ... ok
+test_clock_and_frame_rounding (test_tracking.TestTracking) ... ok
+test_confirmed_only_once_on_gate_jitter (test_tracking.TestTracking) ... ok
+test_direction_and_reidentification_both_ways (test_tracking.TestTracking) ... ok
+test_dropped_frames_and_noisy_boxes (test_tracking.TestTracking) ... ok
+test_lost_before_crossing_no_invented_pass (test_tracking.TestTracking) ... ok
+test_multi_fps_pipeline_render_tracking (test_tracking.TestTracking) ... ok
+test_nearby_locules_visible_together (test_tracking.TestTracking) ... ok
+test_pts_priority_fallback_and_invalid_config (test_tracking.TestTracking) ... ok
+test_same_angle_two_heights_and_two_labels (test_tracking.TestTracking) ... ok
+test_tentative_and_unconfirmed (test_tracking.TestTracking) ... ok
+test_wrong_direction_and_static_not_counted (test_tracking.TestTracking) ... ok
+test_wrong_duration_preserves_stationary_ids_only_for_preview (test_tracking.TestTracking) ... ok
+
+----------------------------------------------------------------------
+Ran 73 tests in 25.760s
+
+OK

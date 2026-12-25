@@ -1,0 +1,115 @@
+{
+  "input_path": "<self-test:18-synthetic-frames>",
+  "input_mode": "video_360",
+  "status": "low_confidence",
+  "grade": "CAN_KIEM_TRA_LAI",
+  "size_tier": "L",
+  "reasons": [
+    "Vùng trái có dấu hiệu nhiễu ngẫu nhiên. Cần kiểm tra hình ảnh đầu vào.",
+    "Quá ít góc khác nhau. Kiểm tra ảnh trùng hoặc video đứng yên.",
+    "Các mốc quan sát trùng hoặc có khoảng trống góc quá lớn.",
+    "Chưa xác nhận đầu vào ghi đúng một vòng quay đều của cùng một trái."
+  ],
+  "warnings": [
+    "Ảnh nhiễu để thử suy luận. Hộp trái và hộc trên dữ liệu này là nhận nhầm.",
+    "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+  ],
+  "device": "cpu",
+  "latency_ms": {
+    "size_ms": 1605.8,
+    "locule_ms": 587.5,
+    "defect_ms": 528.3,
+    "inference_ms": 2721.7,
+    "decision_ms": 2733.8,
+    "total_ms": 2733.8
+  },
+  "size": {
+    "valid_views": 18,
+    "total_views": 18,
+    "height_px": 475.96,
+    "d_max_px": 334.91,
+    "d_min_px": 334.68,
+    "calibrated": false,
+    "mm_per_px": null,
+    "height_mm": null,
+    "d_max_mm": null,
+    "d_min_mm": null,
+    "volume_cm3": null,
+    "size_tier": "L",
+    "mean_confidence": 0.896
+  },
+  "locules": {
+    "mode": "partial_views",
+    "locule_count": null,
+    "visible_max_in_single_view": 8,
+    "rotation_sign_used": 1,
+    "clusters": [],
+    "mean_confidence": 0.319
+  },
+  "defects": {
+    "total_defect_pct": null,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": [],
+    "evidence": [],
+    "unmeasured_labels": []
+  },
+  "coverage": {
+    "eligible": false,
+    "confirmed": false,
+    "valid_views": 18,
+    "total_views": 18,
+    "distinct_views": 0,
+    "noisy_frames": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34
+    ],
+    "duplicate_frames": [],
+    "max_gap_deg": 360,
+    "reasons": [
+      "Vùng trái có dấu hiệu nhiễu ngẫu nhiên. Cần kiểm tra hình ảnh đầu vào.",
+      "Quá ít góc khác nhau. Kiểm tra ảnh trùng hoặc video đứng yên.",
+      "Các mốc quan sát trùng hoặc có khoảng trống góc quá lớn.",
+      "Chưa xác nhận đầu vào ghi đúng một vòng quay đều của cùng một trái."
+    ]
+  },
+  "sample_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34
+  ],
+  "video_codec": null,
+  "frame_count": 18
+}

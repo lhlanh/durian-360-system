@@ -1,0 +1,63 @@
+{
+  "input_path": "tests/fixtures/images/000_pngtree-durian-mon-thong-is-king-of-fruits-durian-png-image_1794849.jpg",
+  "input_mode": "single_image",
+  "status": "no_fruit_detected",
+  "grade": "CAN_KIEM_TRA_LAI",
+  "size_tier": "N/A",
+  "reasons": [
+    "Chưa xác định được trái. Cần kiểm tra lại ảnh."
+  ],
+  "warnings": [
+    "Model kích thước (YOLOv8s) không phát hiện thấy trái 'durian' trên khung nào."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 51.4,
+    "locule_ms": 43.8,
+    "defect_ms": 20.2,
+    "inference_ms": 115.5,
+    "decision_ms": 116.6,
+    "total_ms": 124.2,
+    "sampling_ms": 1.0
+  },
+  "size": null,
+  "locules": {
+    "mode": "single_image_visible",
+    "locule_count": null,
+    "visible_max_in_single_view": 0,
+    "rotation_sign_used": 0,
+    "clusters": [],
+    "mean_confidence": 0.0
+  },
+  "defects": {
+    "total_defect_pct": null,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": [],
+    "evidence": [],
+    "unmeasured_labels": []
+  },
+  "coverage": {
+    "eligible": false,
+    "confirmed": false,
+    "valid_views": 0,
+    "total_views": 1,
+    "distinct_views": 0,
+    "noisy_frames": [],
+    "duplicate_frames": [],
+    "max_gap_deg": 360,
+    "reasons": [
+      "Ảnh đơn chỉ cho biết số hộc nhìn thấy ở một góc."
+    ]
+  },
+  "sample_indices": [
+    0
+  ],
+  "video_codec": null,
+  "frame_count": 1,
+  "preliminary_grade": null,
+  "preliminary_reasons": [
+    "Chưa xác định được trái. Hãy chụp rõ một trái trong khung hình."
+  ]
+}

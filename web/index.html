@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hệ Thống AI Phân Loại Sầu Riêng 360° (3 Mô Hình)</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">AI 360°</div>
+        <div>
+          <h1>Phân Loại Sầu Riêng — Tích Hợp 3 Mô Hình AI</h1>
+          <p class="subtitle">Hiển thị đồng thời 3 màu bounding box trên 1 video/ảnh &amp; trực quan hóa từng mô hình</p>
+        </div>
+      </div>
+      <div class="status-group">
+        <span id="deviceBadge" class="pill pill-neutral">Đang kết nối máy chủ...</span>
+      </div>
+    </div>
+    <div class="legend-bar">
+      <div class="legend-item">
+        <span class="swatch swatch-m1"></span>
+        <strong>Model 1 — Kích thước</strong>
+        <span class="muted">(YOLOv8s · durian)</span>
+      </div>
+      <div class="legend-item">
+        <span class="swatch swatch-m2"></span>
+        <strong>Model 2 — Đếm hộc</strong>
+        <span class="muted">(YOLO11n · hoc-sr)</span>
+      </div>
+      <div class="legend-item">
+        <span class="swatch swatch-m3"></span>
+        <strong>Model 3 — Khuyết điểm</strong>
+        <span class="muted">(YOLO26n · 4 lớp lỗi)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KHU VỰC TẢI FILE & TÙY CHỌN -->
+    <section class="card upload-card">
+      <div id="dropZone" class="drop-zone" tabindex="0">
+        <input id="fileInput" type="file" accept="video/*,image/*" multiple hidden />
+        <div class="drop-icon">🎬</div>
+        <div class="drop-title">Kéo &amp; thả hoặc bấm để chọn <strong>Video 360°</strong> hoặc <strong>Ảnh sầu riêng</strong></div>
+        <div class="drop-hint">
+          Một video, một ảnh hoặc bộ ảnh cách đều theo thứ tự quay của cùng một trái
+        </div>
+        <div id="selectedFiles" class="selected-files hidden"></div>
+      </div>
+
+      <div class="controls-row">
+        <div class="muted">
+          <span id="clockHint">Mỗi video là một vòng quay của một trái.</span>
+          <div>Ảnh đơn chỉ đánh giá phần nhìn thấy.</div>
+          <details id="orderDetails" class="hidden"><summary>Thứ tự ảnh theo tên tệp</summary><ol id="orderList"></ol></details>
+        </div>
+        <button id="runBtn" class="btn-primary" disabled>Chạy Nhận Dạng 3 Model</button>
+      </div>
+
+      <div id="progressWrap" class="progress-wrap hidden">
+        <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+        <div id="progressText" class="progress-text">Đang chuẩn bị...</div>
+      </div>
+      <div id="errorBox" class="error-box hidden"></div>
+    </section>
+
+    <!-- KHU VỰC KẾT QUẢ -->
+    <div id="resultsRoot" class="results-root hidden">
+      <!-- 1. BANNER KẾT QUẢ CUỐI CÙNG -->
+      <section id="finalCard" class="card final-card">
+        <div class="final-left">
+          <div class="section-tag" id="gradeScope">ĐÁNH GIÁ NGOẠI QUAN SƠ BỘ</div>
+          <div class="final-grade-row">
+            <span id="finalGradeBadge" class="grade-badge">—</span>
+            <span id="finalSizeBadge" class="size-badge">Cỡ: —</span>
+          </div>
+          <p id="wholeFruitNote" class="hidden">Chưa xếp hạng toàn trái. Ảnh này chỉ cho thấy một mặt.</p>
+          <p id="coverageInfo" class="muted"></p>
+          <ul id="finalReasons" class="reasons-list"></ul>
+          <section id="reviewBox" class="warnings-box hidden" aria-labelledby="reviewTitle">
+            <strong id="reviewTitle">Cảnh báo cần đối chiếu</strong>
+            <ul id="reviewAlerts"></ul>
+            <div id="reviewClips"></div>
+          </section>
+          <div id="finalWarnings" class="warnings-box hidden"></div>
+        </div>
+        <div class="final-stats">
+          <div class="mini-stat">
+            <span class="mini-label">Chế độ đầu vào</span>
+            <strong id="statMode">—</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-label">Tổng thời gian</span>
+            <strong id="statLatency">—</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-label" id="statLoculeLabel">Tổng hộc ước tính</span>
+            <strong id="statLocules">—</strong>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-label" id="statDefectLabel">Vùng hộp lỗi</span>
+            <strong id="statDefect">—</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. TRÌNH PHÁT VIDEO / ẢNH 3 MÀU TRỰC TIẾP -->
+      <section class="card media-card">
+        <div class="card-head">
+          <div>
+            <h2>Kết quả nhận dạng trên ảnh và video</h2>
+            <p class="muted">Mỗi màu bounding box đại diện cho 1 mô hình riêng biệt</p>
+          </div>
+          <div class="media-actions">
+            <a id="downloadMediaBtn" class="btn-secondary hidden" download>Tải Video/Ảnh Nhận Dạng</a>
+            <a id="downloadStripBtn" class="btn-secondary hidden" download>Tải ảnh đối chiếu</a>
+            <a id="downloadJsonBtn" class="btn-secondary hidden" download>Tải JSON</a>
+          </div>
+        </div>
+
+        <div class="media-stage">
+          <video id="resultVideo" class="result-media hidden" controls autoplay loop muted playsinline></video>
+          <img id="resultImage" class="result-media hidden" alt="Kết quả nhận dạng 3 model" />
+        </div>
+
+        <div id="videoTracks" class="hidden"></div>
+        <details id="stripDetails" class="strip-details hidden">
+          <summary>Xem ảnh đối chiếu các khung đã chọn</summary>
+          <div class="strip-wrap">
+            <img id="stripImage" alt="Ảnh trải góc 360 độ" />
+          </div>
+        </details>
+      </section>
+
+      <!-- 3. CHI TIẾT TỪNG MÔ HÌNH (3 THẺ MÀU RIÊNG BIỆT) -->
+      <section class="models-grid">
+        <!-- MODEL 1: KÍCH THƯỚC -->
+        <article class="card model-card model-m1">
+          <div class="model-head">
+            <div class="model-title-row">
+              <span class="swatch swatch-m1"></span>
+              <h3>Model 1 — Kích Thước</h3>
+            </div>
+            <span id="m1Latency" class="latency-chip">— ms</span>
+          </div>
+          <p class="model-arch">YOLOv8s · Nhận diện toàn trái (<code>durian</code>) &amp; tạo Anchor ROI</p>
+          <div id="m1Body" class="model-body"></div>
+        </article>
+
+        <!-- MODEL 2: ĐẾM HỘC -->
+        <article class="card model-card model-m2">
+          <div class="model-head">
+            <div class="model-title-row">
+              <span class="swatch swatch-m2"></span>
+              <h3>Model 2 — Đếm Hộc</h3>
+            </div>
+            <span id="m2Latency" class="latency-chip">— ms</span>
+          </div>
+          <p class="model-arch">YOLO11n · Hộc (<code>hoc-sr</code>) · Video đếm theo ID qua hai vạch</p>
+          <div id="m2Body" class="model-body"></div>
+        </article>
+
+        <!-- MODEL 3: KHUYẾT ĐIỂM -->
+        <article class="card model-card model-m3">
+          <div class="model-head">
+            <div class="model-title-row">
+              <span class="swatch swatch-m3"></span>
+              <h3>Model 3 — Khuyết Điểm</h3>
+            </div>
+            <span id="m3Latency" class="latency-chip">— ms</span>
+          </div>
+          <p class="model-arch">YOLO26n · 4 lớp lỗi trên vùng trái quan sát được</p>
+          <div id="m3Body" class="model-body"></div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

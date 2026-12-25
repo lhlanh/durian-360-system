@@ -1,0 +1,3 @@
+7a1501ee70999c847b385e30146d5432b1b8483a155c07061a901cda41c5103e  weights/defect_yolo26n.pt
+bdee49d7fffb47a0f7ad9f2a3522e7c811f3d0aa872da8bb307ac2c0ea28a77a  weights/locule_yolo11n.pt
+45dbb4443db3f2670f3884f8b5ce5dc756ae53797c3cb20171fc2d903ef1d1a4  weights/size_yolov8s.pt

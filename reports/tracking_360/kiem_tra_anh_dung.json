@@ -1,0 +1,1910 @@
+{
+  "input_path": "/var/folders/2j/mh4z9ck923lgc236f0kn8rfr0000gp/T/tmpj7u_u4my/anh_dung.avi",
+  "input_mode": "video_360",
+  "status": "low_confidence",
+  "grade": "CAN_KIEM_TRA_LAI",
+  "size_tier": "M",
+  "reasons": [
+    "Có mốc lặp lại cùng vùng ảnh trái. Kiểm tra thứ tự và chu kỳ quay.",
+    "Quá ít góc khác nhau. Kiểm tra ảnh trùng hoặc video đứng yên.",
+    "Các mốc quan sát trùng hoặc có khoảng trống góc quá lớn."
+  ],
+  "warnings": [
+    "Chưa cung cấp hệ số hiệu chuẩn mm_per_px: kích thước đang xuất theo pixel & nhóm cỡ tương đối."
+  ],
+  "device": "mps",
+  "latency_ms": {
+    "size_ms": 3275.9,
+    "locule_ms": 1567.7,
+    "defect_ms": 1125.2,
+    "inference_ms": 5968.7,
+    "decision_ms": 6270.5,
+    "total_ms": 6270.5,
+    "sampling_ms": 172.3
+  },
+  "size": {
+    "valid_views": 18,
+    "total_views": 18,
+    "height_px": 375.51,
+    "d_max_px": 324.4,
+    "d_min_px": 324.4,
+    "calibrated": false,
+    "mm_per_px": null,
+    "height_mm": null,
+    "d_max_mm": null,
+    "d_min_mm": null,
+    "volume_cm3": null,
+    "size_tier": "M",
+    "mean_confidence": 0.959
+  },
+  "locules": {
+    "mode": "partial_views",
+    "locule_count": null,
+    "visible_max_in_single_view": 1,
+    "rotation_sign_used": -1,
+    "clusters": [],
+    "mean_confidence": 0.0
+  },
+  "defects": {
+    "total_defect_pct": null,
+    "has_severe_defect": false,
+    "severe_labels_triggered": [],
+    "by_class": [],
+    "instances": [],
+    "evidence": [],
+    "unmeasured_labels": []
+  },
+  "tracking": {
+    "fps": 30.0,
+    "time_source": "pts",
+    "duration_s": 3.6,
+    "turn_seconds": 3.6,
+    "speed_deg_s": 100.0,
+    "sweep_deg": 360.0,
+    "timing_ok": true,
+    "reasons": [],
+    "angles": [
+      0.0,
+      3.333333,
+      6.666667,
+      10.0,
+      13.333333,
+      16.666667,
+      20.0,
+      23.333333,
+      26.666667,
+      30.0,
+      33.333333,
+      36.666667,
+      40.0,
+      43.333333,
+      46.666667,
+      50.0,
+      53.333333,
+      56.666667,
+      60.0,
+      63.333333,
+      66.666667,
+      70.0,
+      73.333333,
+      76.666667,
+      80.0,
+      83.333333,
+      86.666667,
+      90.0,
+      93.333333,
+      96.666667,
+      100.0,
+      103.333333,
+      106.666667,
+      110.0,
+      113.333333,
+      116.666667,
+      120.0,
+      123.333333,
+      126.666667,
+      130.0,
+      133.333333,
+      136.666667,
+      140.0,
+      143.333333,
+      146.666667,
+      150.0,
+      153.333333,
+      156.666667,
+      160.0,
+      163.333333,
+      166.666667,
+      170.0,
+      173.333333,
+      176.666667,
+      180.0,
+      183.333333,
+      186.666667,
+      190.0,
+      193.333333,
+      196.666667,
+      200.0,
+      203.333333,
+      206.666667,
+      210.0,
+      213.333333,
+      216.666667,
+      220.0,
+      223.333333,
+      226.666667,
+      230.0,
+      233.333333,
+      236.666667,
+      240.0,
+      243.333333,
+      246.666667,
+      250.0,
+      253.333333,
+      256.666667,
+      260.0,
+      263.333333,
+      266.666667,
+      270.0,
+      273.333333,
+      276.666667,
+      280.0,
+      283.333333,
+      286.666667,
+      290.0,
+      293.333333,
+      296.666667,
+      300.0,
+      303.333333,
+      306.666667,
+      310.0,
+      313.333333,
+      316.666667,
+      320.0,
+      323.333333,
+      326.666667,
+      330.0,
+      333.333333,
+      336.666667,
+      340.0,
+      343.333333,
+      346.666667,
+      350.0,
+      353.333333,
+      356.666667
+    ],
+    "direction": -1,
+    "direction_source": "keyframes",
+    "band_radius": 0.06,
+    "eligible": false,
+    "tracks": [
+      {
+        "id": "H01",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 16.44,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7718503475189209,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 0,
+            "u": -0.0284,
+            "v": 0.5152,
+            "phi": 1.63,
+            "confidence": 0.7719,
+            "reliable": true,
+            "box": [
+              236.81,
+              75.17,
+              434.98,
+              441.87
+            ]
+          },
+          {
+            "frame": 1,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 4.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 2,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 8.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 3,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 11.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 4,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 14.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 5,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 18.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 6,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 21.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 7,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 24.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 8,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 28.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 9,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 31.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H02",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 49.77,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 10,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 34.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 11,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 38.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 12,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 41.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 13,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 44.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 14,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 48.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 15,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 51.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 16,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 54.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 17,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 58.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 18,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 61.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 19,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 64.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H03",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 83.11,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 20,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 68.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 21,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 71.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 22,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 74.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 23,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 78.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 24,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 81.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 25,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 84.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 26,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 88.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 27,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 91.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 28,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 94.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 29,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 98.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H04",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 116.44,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 30,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 101.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 31,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 104.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 32,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 108.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 33,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 111.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 34,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 114.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 35,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 118.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 36,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 121.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 37,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 124.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 38,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 128.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 39,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 131.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H05",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 149.77,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 40,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 134.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 41,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 138.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 42,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 141.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 43,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 144.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 44,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 148.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 45,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 151.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 46,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 154.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 47,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 158.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 48,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 161.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 49,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 164.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H06",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 183.11,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 50,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 168.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 51,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 171.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 52,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 174.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 53,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 178.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 54,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 181.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 55,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 184.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 56,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 188.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 57,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 191.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 58,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 194.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 59,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 198.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H07",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 216.44,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 60,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 201.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 61,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 204.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 62,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 208.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 63,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 211.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 64,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 214.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 65,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 218.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 66,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 221.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 67,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 224.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 68,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 228.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 69,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 231.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H08",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 249.77,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 70,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 234.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 71,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 238.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 72,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 241.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 73,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 244.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 74,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 248.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 75,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 251.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 76,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 254.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 77,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 258.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 78,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 261.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 79,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 264.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H09",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 283.11,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 80,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 268.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 81,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 271.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 82,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 274.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 83,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 278.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 84,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 281.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 85,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 284.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 86,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 288.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 87,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 291.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 88,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 294.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 89,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 298.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H10",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 316.44,
+        "v_norm": 0.5166,
+        "hits": 10,
+        "independent_views": 4,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 90,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 301.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 91,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 304.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 92,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 308.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 93,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 311.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 94,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 314.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 95,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 318.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 96,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 321.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 97,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 324.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 98,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 328.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 99,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 331.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "H11",
+        "label": "hoc-sr",
+        "status": "preview",
+        "angle_deg": 346.44,
+        "v_norm": 0.5166,
+        "hits": 8,
+        "independent_views": 3,
+        "peak_confidence": 0.7584381699562073,
+        "crossing_frame": null,
+        "joined_seam": false,
+        "observations": [
+          {
+            "frame": 100,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 334.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 101,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 338.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 102,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 341.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 103,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 344.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 104,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 348.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 105,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 351.44,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 106,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 354.77,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          },
+          {
+            "frame": 107,
+            "u": -0.0252,
+            "v": 0.5166,
+            "phi": 358.11,
+            "confidence": 0.7584,
+            "reliable": true,
+            "box": [
+              236.4,
+              75.92,
+              434.3,
+              442.1
+            ]
+          }
+        ]
+      }
+    ],
+    "association": "angular",
+    "issues": [],
+    "confirmed_locules": null,
+    "confirmed_defects": null
+  },
+  "coverage": {
+    "eligible": false,
+    "confirmed": true,
+    "valid_views": 18,
+    "total_views": 18,
+    "distinct_views": 1,
+    "noisy_frames": [],
+    "duplicate_frames": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      48,
+      54,
+      60,
+      66,
+      72,
+      78,
+      84,
+      90,
+      96,
+      102
+    ],
+    "max_gap_deg": 360.0,
+    "reasons": [
+      "Có mốc lặp lại cùng vùng ảnh trái. Kiểm tra thứ tự và chu kỳ quay.",
+      "Quá ít góc khác nhau. Kiểm tra ảnh trùng hoặc video đứng yên.",
+      "Các mốc quan sát trùng hoặc có khoảng trống góc quá lớn."
+    ]
+  },
+  "sample_indices": [
+    1,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90,
+    96,
+    102
+  ],
+  "video_codec": null,
+  "frame_count": 108,
+  "preliminary_grade": null,
+  "preliminary_reasons": []
+}
